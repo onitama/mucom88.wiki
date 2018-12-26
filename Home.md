@@ -13,6 +13,9 @@ OPEN MUCOM88プロジェクトは、オリジナルのMUCOM88ソースコード�
 githubアカウントがあれば、誰でも編集が可能ですので、どんどんご参加ください。
 
 ***
+- 最新版ダウンロード https://onitama.tv/mucom88/index.html
+- 更新履歴 https://github.com/onitama/mucom88/blob/master/package/history.txt
+- ライセンス https://github.com/onitama/mucom88/blob/master/package/license.txt
 
 - [[MUCOM88 Windowsについて]]
 - [[PC-8801版ソースコードについて]]
