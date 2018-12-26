@@ -13,6 +13,16 @@ MUCOM88 Windowsを使用することにより、音楽記述に特化した言�
 - 更新履歴 https://github.com/onitama/mucom88/blob/master/package/history.txt
 - ライセンス https://github.com/onitama/mucom88/blob/master/package/license.txt
 
+- [[メニュースクリーン]]
+- [[リズム音源について]]
+- [[音色エディタについて]]
+- [[音色データファイルについて]]
+- [[ADPCMデータファイルについて]]
+- [[実チップの使用について]]
+- [[コマンドライン版について]]
+- [[HSPプラグインについて]]
+- [[不具合・注意点など]]
+
 ## 動作環境
 
 MUCOM88 Windowsは、サウンド再生が可能なWindows XP以降のシステム上で動作します。
