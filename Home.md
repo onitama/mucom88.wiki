@@ -18,6 +18,7 @@ githubアカウントがあれば、誰でも編集が可能ですので、ど�
 - ライセンス https://github.com/onitama/mucom88/blob/master/package/license.txt
 
 - [[MUCOM88 Windowsについて]]
+- [[MMLリファレンス]]
 - [[PC-8801版ソースコードについて]]
 - [[ファイルフォーマット]]
 - [[要望・提案など]]
