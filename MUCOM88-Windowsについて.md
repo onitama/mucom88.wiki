@@ -9,10 +9,6 @@ MUCOM88をWindows上で動作させるためのシステムです。
 MUCOM88 Windowsを使用することにより、音楽記述に特化した言語MML(Music Macro Language)として記述された音楽を、PC-8801の音源と同様に演奏させることができます。
 また、SCCI(Sound Chip Common Interface)を経由することで実際のFM音源チップ(YM2608)による演奏をサポートしています。
 
-- 最新版ダウンロード https://onitama.tv/mucom88/index.html
-- 更新履歴 https://github.com/onitama/mucom88/blob/master/package/history.txt
-- ライセンス https://github.com/onitama/mucom88/blob/master/package/license.txt
-
 - [[メニュースクリーン]]
 - [[リズム音源について]]
 - [[音色エディタについて]]
