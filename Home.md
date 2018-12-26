@@ -14,4 +14,4 @@ OPEN MUCOM88プロジェクトは、オリジナルのMUCOM88ソースコード�
 
 ***
 
-- [[MUCOM88 Windowsについて|MUCOM88Win]]
+- [[MUCOM88 Windowsについて]]
