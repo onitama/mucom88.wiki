@@ -1,4 +1,6 @@
+[[Open MUCOM88 WiKi|Home]]<br>
 [[MUCOM88 Windowsについて]]<br>
+***
 [MUCOM88 Windows download](https://onitama.tv/mucom88/)<br>
 [Open MUCOM Repository](https://github.com/onitama/mucom88)<br>
 [PC-88ディスクイメージ](https://www.ancient.co.jp/~mucom88/)<br>
