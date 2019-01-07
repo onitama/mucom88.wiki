@@ -1,5 +1,6 @@
 [[Open MUCOM88 WiKi|Home]]<br>
 [[MUCOM88 Windowsについて]]<br>
+[[MMLリファレンス]]<br>
 ***
 [MUCOM88 Windows download](https://onitama.tv/mucom88/)<br>
 [Open MUCOM Repository](https://github.com/onitama/mucom88)<br>
