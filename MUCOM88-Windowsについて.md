@@ -2,16 +2,17 @@ MUCOM88をWindows上で動作させるためのシステムです。
 コマンドライン版、GUI版の両方が用意されています。
 
 		mucom88win.exe         Windows GUI版エディタ
-		FmToneEditor.exe       Windows GUI版音色エディタ
-		mucom88DatToTxt.exe    Windows GUI版音色変換ツール
 		mucom88.exe            Windows コマンドライン版
 
 MUCOM88 Windowsを使用することにより、音楽記述に特化した言語MML(Music Macro Language)として記述された音楽を、PC-8801の音源と同様に演奏させることができます。
 また、SCCI(Sound Chip Common Interface)を経由することで実際のFM音源チップ(YM2608)による演奏をサポートしています。
 
+アプリケーションの更新履歴については、[「history.txt」](https://github.com/onitama/mucom88/blob/master/package/history.txt)を参照してください。
+
 - [[メニュースクリーン]]
 - [[リズム音源について]]
 - [[音色エディタについて]]
+- [[オートプレイヤー]]
 - [[実チップの使用について]]
 - [[コマンドライン版について]]
 - [[HSPプラグインについて]]
@@ -34,9 +35,9 @@ Windows GUIベースでMMLの編集と演奏が可能です。
 		メニュースクリーン呼び出し ([F1]キー)
 		編集中のMMLを保存 ([ctrl]+[S]キー)
 		編集中のMMLを演奏 ([F5]または[F12]キー)
-		演奏の停止 ([ESC]キー)
+		演奏の停止・再開 ([ESC]キー)
 		演奏の早送り([ctrl]+[F1]キー)
-		音色エディタの起動(V.EDITボタン)
+		音色エディタの表示ON/OFF(V.EDITボタン)
 
 MMLの編集画面では、
 
@@ -47,7 +48,7 @@ MMLの編集画面では、
 MMLの記述にエラーがあった場合も、そこに表示されます。
 MMLは、テキストファイルとして読み込み・保存ができるので気軽な気持ちで読み書きが可能です。
 
-MML記述についての詳細は、「MUCOM88_REF.txt」を参考にしてください。
+MML記述についての詳細は、[MMLリファレンス](https://github.com/onitama/mucom88/wiki/MML%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)を参考にしてください。
 また、サンプルMML(sampl1～sampl3)も、実際の作成に役立つはずです。
 MML編集以外の操作は、[F1]キーで呼び出されるメニュースクリーンから行います。
 
