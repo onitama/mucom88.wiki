@@ -5,4 +5,7 @@ kumatan氏による、MDPlayer、及びmucomMD2vgmでMUCOM88のMML(.muc)をサ�
 https://github.com/kuma4649/MDPlayer<br>
 https://github.com/kuma4649/mucomMD2vgm/releases
 
+aosoft氏によるWebブラウザ上での実装、MUCOM88 on Webはこちらからお試し頂けます。
+https://aosoft.github.io/MucomWeb.Play/
+
 この他、公開されているツールなどありましたらお知らせください。
