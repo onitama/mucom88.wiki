@@ -5,7 +5,7 @@ MUCOM88をWindows上で動作させるためのシステムです。
 		mucom88.exe            Windows コマンドライン版
 
 MUCOM88 Windowsを使用することにより、音楽記述に特化した言語MML(Music Macro Language)として記述された音楽を、PC-8801の音源と同様に演奏させることができます。
-また、SCCI(Sound Chip Common Interface)を経由することで実際のFM音源チップ(YM2608)による演奏をサポートしています。
+また、SCCI(Sound Chip Common Interface)を経由することで実際のFM音源チップ(YM2608/YM2203)による演奏をサポートしています。
 
 ![mucom88win_v046](https://onitama.tv/mucom88/img/mucom88win_v046.jpg)
 
