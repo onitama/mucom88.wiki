@@ -1,6 +1,6 @@
 ## MUCOM88 リファレンスマニュアル
-
 - [MUCOM88 リファレンスマニュアル](#mucom88-リファレンスマニュアル)
+- [MML Reference in English](MMLReference)
 - [■ パート構成](#-パート構成)
 - [■ 基本的なMMLの書き方](#-基本的なmmlの書き方)
 - [■ MML内部](#-mml内部)
