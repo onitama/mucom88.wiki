@@ -18,4 +18,7 @@ https://github.com/overgo256/MUCOM88
 https://twitter.com/Yukinyan201006/status/1224567321726898176<br>
 https://www.dropbox.com/s/x10kbn0pef0069c/OPNA_Rhythm.ZIP?dl=0
 
+KuSunda氏によるメガドライブ/Genesis向け(SGDK)の実装が公開されています。<br>
+https://github.com/KuSunda/MUCOM88mdz
+
 この他、公開されているツールなどありましたらお知らせください。
