@@ -13,7 +13,7 @@ The purpose of this WiKi is to collect information about OPEN MUCOM88 and to exp
 If you have a github account, anyone can fork and add or modify it, so please join us.
 The feedback we receive will be reflected on this page and in our documentation.
 ***
-- Recent version download https://onitama.tv/mucom88/index.html
+- Recent version download https://onitama.tv/mucom88/index_en.html
 - Update history https://github.com/onitama/mucom88/blob/master/package/history.txt
 - License https://github.com/onitama/mucom88/blob/master/package/license.txt
 
