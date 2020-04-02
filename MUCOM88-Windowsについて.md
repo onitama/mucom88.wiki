@@ -1,3 +1,5 @@
+[English version is here](About MUCOM88 Windows)<br>
+
 MUCOM88をWindows上で動作させるためのシステムです。
 コマンドライン版、GUI版の両方が用意されています。
 
