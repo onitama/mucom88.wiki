@@ -1,4 +1,7 @@
 This is a system to run MUCOM88 on Windows.
+
+- Recent version download https://onitama.tv/mucom88/index_en.html
+
 Both the command line version and GUI version are available.
 
 		mucom88win.exe         Windows GUI version editor
